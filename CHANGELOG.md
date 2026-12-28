@@ -1,5 +1,17 @@
 # Changelog
 
+## [23.5.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.4.0...arize-phoenix-v23.5.0) (2026-12-28)
+
+
+### Features
+
+* **annotations:** link project evaluator annotations to their evaluator trace ([#18806](https://github.com/Arize-ai/phoenix/issues/18806)) ([f404bfa](https://github.com/Arize-ai/phoenix/commit/f404bfab68d566e67b5396968cfa94e0c7d4fee0))
+
+
+### Bug Fixes
+
+* **evaluators:** reject LLM evaluators whose prompt can't answer every output ([#19228](https://github.com/Arize-ai/phoenix/issues/19228)) ([0c17989](https://github.com/Arize-ai/phoenix/commit/0c17989e907633884c94eab2f7c0925ced279b30))
+
 ## [23.4.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.3.0...arize-phoenix-v23.4.0) (2026-12-28)
 
 
